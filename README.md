@@ -1,16 +1,35 @@
-## Hi there 👋
+# Sup 👋
 
-<!--
-**ImronFrontend/ImronFrontend** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i write code btw
 
-Here are some ideas to get you started:
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+     ▄▀ ▄▀         OS   Arch Linux x86_64
+      ▀  ▀         KER  Linux 6.18.6-zen1-1-zen
+    █▀▀▀▀▀█▄       PKG  548 (pacman)
+    █░░░░░█ █      SH   zsh 5.9
+    ▀▄▄▄▄▄▀▀       WM   dwm (X11)
+
+```
+
+**what i do**
+```
+→ build stuff that works
+→ break stuff that doesn't
+→ fix it with duct tape and stackoverflow
+```
+
+**stack**
+```
+html • css • scratch
+```
+
+**find me**
+```
+github.com/ImronFrontend
+imroniskandarov240@gmail.com
+```
+
+---
+
+*i use manjaro btw*
